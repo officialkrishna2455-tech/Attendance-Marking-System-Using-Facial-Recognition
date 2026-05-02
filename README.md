@@ -492,7 +492,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2025 Shivam Indore, Abhay Dwivedi
+Copyright (c) 2025 Shivam Indore, Krishna.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -513,6 +513,8 @@ copies or substantial portions of the Software.
 - GitHub: [@indoreshivam2006](https://github.com/indoreshivam2006)
 - Project Link: [https://github.com/indoreshivam2006/REAL-TIME-ATTENDANCE-MARKING-USING-FACIAL-RECOGNITION-](https://github.com/indoreshivam2006/REAL-TIME-ATTENDANCE-MARKING-USING-FACIAL-RECOGNITION-)
 
+**Krishna**
+- Github: [officialkrishna2455-tech](https://github.com/officialkrishna2455-tech)
 ---
 
 ## 🙏 Acknowledgments
@@ -529,6 +531,6 @@ copies or substantial portions of the Software.
 
 **⭐ Star this repository if you find it helpful!**
 
-Made with ❤️ by [Shivam Indore](https://github.com/indoreshivam2006).
+Made with ❤️ by Shivam Indore & Krishna
 
 </div>
